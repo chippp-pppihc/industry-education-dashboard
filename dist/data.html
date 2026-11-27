@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>产教智对 · 数据输入</title><link rel="stylesheet" href="pipeline.css"><link rel="stylesheet" href="dashboard.css?v=20261123-cleanhead1"><link rel="stylesheet" href="workbench.css?v=20261123-loadmotion1"></head>
+<body data-page="data"><div class="wrap"><header class="top site-header" id="header"><a class="brand" href="data.html" aria-label="产教智对首页"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3 28 26H2Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15 11 8 15H7Z" fill="#78B6C8" fill-opacity=".4"/></svg><span>产教智对</span></a><nav aria-label="主导航"><a id="dataLink" data-route="data" href="data.html" aria-current="page">数据输入</a><a id="featuresLink" data-route="features" href="features.html">特征提取</a><a id="pairingLink" data-route="index" href="index.html">供需配对</a><a id="gapLink" data-route="gap" href="gap.html">现状差距</a><a id="planLink" data-route="plan" href="plan.html">专业方案设计</a><a id="effectLink" data-route="effect" href="effect.html">效果验证</a><a id="riskLink" data-route="risk" href="risk.html">风险预测与应对</a></nav></header>
+<section class="intro"><div><h1>供需数据输入</h1></div><div class="intro-actions"><span class="load-state ready" id="loadStatus" role="status">数据已就绪</span><button class="btn primary" id="loadData">重新加载</button></div></section>
+<section class="data-scope" aria-label="数据范围"><span>北京工作地</span><span>2023—2025年</span><span>计算机相关岗位</span></section>
+
+<main class="data-workbench" id="dataWorkbench" aria-busy="false">
+<section class="metric-strip" id="sources" aria-label="关键数据"></section>
+<section class="input-overview" aria-label="供需数据概览">
+<article class="demand-overview"><div class="section-head"><h2>企业需求</h2><span>招聘样本筛选</span></div><div class="sampling-chart" id="funnel"></div><p class="section-meta">2023—2025年 · 北京工作地 · 计算机相关岗位</p></article>
+<article class="supply-overview"><div class="section-head"><h2>学校供给</h2><span>北京交通大学 · 计算机科学与技术</span></div><div class="cohort-layout" id="cohort"></div><p class="section-meta">2020级培养方案 · 2024届毕业去向</p></article>
+</section>
+<section class="data-preview" aria-label="数据预览"><div class="table-toolbar"><div class="tabs" id="previewTabs" role="tablist" aria-label="预览数据来源"></div><span id="previewCount" class="table-count"></span></div><div id="preview" class="preview"></div></section>
+<div class="next-bar"><span>特征提取</span><a class="btn" id="next" href="features.html">查看特征矩阵</a></div>
+</main>
+<footer>产教智对</footer><div class="sr-only" id="announcement" aria-live="polite"></div></div><script src="dashboard-shell.js?v=20261123-enterprise1"></script><script src="pipeline-nav.js?v=20261123-nav2"></script><script src="pipeline-data.js"></script><script src="pipeline.js?v=20261123-loadmotion1"></script></body></html>

@@ -1,0 +1,17 @@
+# Local development and private files
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.docx
+*.pdf
+*.xlsx
+*.parquet
+.idea/
+.vscode/

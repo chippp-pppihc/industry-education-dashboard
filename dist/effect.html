@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#466F87"><title>产教智对 · 效果验证</title><link rel="stylesheet" href="effect.css?v=curriculum-tiers-20261123"><link rel="stylesheet" href="dashboard.css?v=20261123-cleanhead1"><link rel="stylesheet" href="workbench.css?v=20261123-loadmotion1"></head>
+<body><div class="wrap">
+<header class="top site-header" id="header"><a class="brand" href="data.html" aria-label="产教智对首页"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3 28 26H2Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15 11 8 15H7Z" fill="#78B6C8" fill-opacity=".4"/></svg><span>产教智对</span></a><nav aria-label="主导航"><a id="dataLink" data-route="data" href="data.html">数据输入</a><a id="featuresLink" data-route="features" href="features.html">特征提取</a><a id="pairingLink" data-route="index" href="index.html">供需配对</a><a id="gapLink" data-route="gap" href="gap.html">现状差距</a><a id="planLink" data-route="plan" href="plan.html">专业方案设计</a><a id="effectLink" data-route="effect" href="effect.html" aria-current="page">效果验证</a><a id="riskLink" data-route="risk" href="risk.html">风险预测与应对</a></nav></header>
+<section class="intro"><div><h1>课程调整的四年效果推演</h1></div><button class="btn" id="replay" type="button"><span aria-hidden="true">↻</span> 演示走势</button></section>
+
+<section class="scope-row" aria-label="选择培养路径"><span class="scope-label">培养路径</span><div class="scope-buttons" id="scopes"></div></section>
+<main>
+<section class="chart-board" aria-labelledby="chartHeading">
+<div class="board-top"><div><div class="small-label">需求加权课程覆盖率</div><h2 id="chartHeading">七条路径 · 需求加权汇总</h2></div><span class="period">2023—2025年北京需求 · 重抽样5,000次</span></div>
+<div class="chart-layout"><div class="plot-area"><div class="legend" id="legend" aria-label="突出显示情景曲线"></div><div class="plot-wrap"><svg id="chart" viewBox="0 0 840 350" role="img" aria-labelledby="chartTitle chartDesc"><title id="chartTitle">四年课程覆盖率对比</title><desc id="chartDesc">原方案与乐观、基准、悲观情景的年度课程覆盖率。</desc><defs><clipPath id="revealClip"><rect id="reveal" x="55" y="0" width="760" height="320"/></clipPath></defs><g id="grid"></g><g id="yearHits"></g><g id="cursor"></g><g id="curves" clip-path="url(#revealClip)"></g><g id="axisLabels"></g></svg></div><div class="chart-note"><span id="overlapNote"></span></div></div>
+<aside class="snapshot" aria-labelledby="snapshotTitle"><div class="snapshot-heading"><span class="small-label">阶段对照</span><h3 id="snapshotTitle">第4学年末</h3></div><div class="original-value"><span><i class="line-key original"></i>原方案</span><strong id="originalValue">—</strong></div><div id="stageValues" class="stage-values"></div></aside></div>
+<div class="year-timeline" id="timeline" aria-label="选择培养阶段"></div>
+</section>
+<section class="stage-panel" aria-labelledby="stageHeading"><div class="section-heading"><div><div class="small-label" id="stageKicker">第四学年</div><h2 id="stageHeading">综合检验</h2></div><span class="stage-scenario" id="stageScenario">乐观情景</span></div><div id="courseEvents" class="course-events"></div></section>
+<section class="scenario-section" aria-labelledby="scenarioHeading"><div class="section-heading"><div><h2 id="scenarioHeading">课程更新情景</h2></div></div><div class="scenario-cards" id="scenarioCards"></div></section>
+<div class="risk-next"><a class="btn" id="riskNext" href="risk.html">查看风险与应对</a></div><div class="bottom-line"><button class="text-button" id="export" type="button">导出当前路径数据</button></div>
+</main><footer class="foot"><span>2020级培养方案 · 2023—2025年北京招聘</span></footer><div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
+</div><script src="dashboard-shell.js?v=20261123-enterprise1"></script><script src="pipeline-nav.js?v=20261123-nav2"></script><script src="effect-data.js?v=curriculum-tiers-20261123"></script><script src="effect.js?v=curriculum-tiers-20261123"></script></body></html>
